@@ -8,14 +8,14 @@ introContent: |
   Biomedical Engineering sits at the intersection of medical science and engineering. My childhood dream was to become a doctor, but in high school I found another passion—computer programming. Not wanting to choose one over the other, I found biomedical engineering to be the perfect blend: building software and devices that can impact patient care at scale.
 
 
-  Currently, I'm working for a Vancouver based startup to develop an automated drug delivery device (details below). At UBC, every BMEG degree is unique to the individual as you're encouraged to take courses across nearly 10 different discplines. As my passion is for cellular engineering & bioinformatics, my studies span both lab, theory & software work. Details on my lab work are available below as well as all the courses I've taken at UBC with the software work available on it's own page. 
+  Today I'm a software engineering co-op at Amgen (September 2026 – April 2027), building tools that help scientists in Large Molecule Discovery get at their instrument data. I also founded Karcytics, a platform for analysing lab data such as flow cytometry that is used in UBC's Molecular Immunology and Virology Laboratory course. Before that I was a founding member of a Vancouver startup developing an automated drug delivery device (details below). At UBC, every BMEG degree is unique to the individual as you're encouraged to take courses across nearly 10 different discplines. As my passion is for cellular engineering & bioinformatics, my studies span both lab, theory & software work. Details on my lab work are available below as well as all the courses I've taken at UBC with the software work available on it's own page. 
 
 
   My long-term goal is a career in synthetic immunology, where I’ll engineer immune cells for personalized therapies. I believe custom cell therapies are the future of medicine, and I’m excited to gain both wet-lab experience in cell engineering and computational expertise to model and optimize cellular processes.
 
 
 startupDescription: |
-   I am one of the founding members for Patch, a biotech company based in Vancouver. It was founded by one of my colleagues in SBME at UBC along with a small team of engineers across various disciplines. My role is focused on simulations for the model and assisting the design engineer as needed. This priamarily meant utilizing Solidworks to create fluid & static simulation for our product. I also am responsible for our private cloud in Oracle that I set up to help host some of our automation tools. The website for more information is linked [here](https://patch-med.base44.app/). 
+   From January 2025 to May 2026 I was one of the founding members of Patch, a biotech company based in Vancouver. It was founded by one of my colleagues in SBME at UBC along with a small team of engineers across various disciplines. My role focused on simulations for the model and assisting the design engineer as needed. This primarily meant using SolidWorks to create fluid & static simulation for our product. I was also responsible for the private Oracle cloud I set up to host some of our automation tools. The website for more information is linked [here](https://patch-med.base44.app/). 
 
 
 
@@ -154,47 +154,47 @@ courses:
     category: "BMEG"
 
   - title: "BMEG310- Introduction to Bioinformatics"
-    summary: "Currently enrolled - This course is focused on using R to analyze bioinformatics databases for solving problems in genomics, proteomics among other things. "
+    summary: "This course is focused on using R to analyze bioinformatics databases for solving problems in genomics, proteomics among other things. "
     category: "BMEG"
 
   - title: "BMEG371- Transport Phenomena within Cells and Tissues"
-    summary: "Currently enrolled - This course is focused on fluid flows analysis within both healtyh and diseaseed cells along with tissues through mathematics."
+    summary: "This course is focused on fluid flows analysis within both healtyh and diseaseed cells along with tissues through mathematics."
     category: "BMEG"
 
   - title: "MICB302- Immunology"
-    summary: "Currently enrolled - This course was focused of the mechanisms of both innate & adaptive immune responses. This included content on the development of T & B lymphocytes, antigen processing/presentation and more. "
+    summary: "This course was focused of the mechanisms of both innate & adaptive immune responses. This included content on the development of T & B lymphocytes, antigen processing/presentation and more. "
     category: "MICB"
 
   - title: "BIOC202- Introductory Medical Biochemistry"
-    summary: "Currently enrolled - This course is an introduction to proteins & enzymes at the atomic level. The course emphasizes human biochemistry & designed for students in the health science fields. "
+    summary: "This course is an introduction to proteins & enzymes at the atomic level. The course emphasizes human biochemistry & designed for students in the health science fields. "
     category: "BIOC"
 
   - title: "CHEM235- Organic Chemistry Laboratory"
-    summary: "Currently enrolled - An organic chemistry lab focused on implementing practically chemistry principles learned in CHEM 233."
+    summary: "An organic chemistry lab focused on implementing practically chemistry principles learned in CHEM 233."
     category: "CHEM"
 
   - title: "CPSC121- Models of Computation"
-    summary: "Currently enrolled - A course focused on the physical & mathematical structure of computation including boolean algebra, finite state machines, sets and relations among other concepts."
+    summary: "A course focused on the physical & mathematical structure of computation including boolean algebra, finite state machines, sets and relations among other concepts."
     category: "CPSC"
 
   - title: "BMEG321- Biomedical Instrumentation"
-    summary: "Currently enrolled - This course covers the fundamental principles of medical instruments of nervous, respiratory & circulatory systems. It also covers medical imaging & robotic surgery. "
+    summary: "This course covers the fundamental principles of medical instruments of nervous, respiratory & circulatory systems. It also covers medical imaging & robotic surgery. "
     category: "BMEG"
 
   - title: "BMEG350- Human Structure/Function from Cells to Systems"
-    summary: "Currently enrolled - This is a fundamental biology course for BMEG that covers topics like human anatomy, physiology & histology. The course includes a cadaver lab to complement the theory learned in the course. "
+    summary: "This is a fundamental biology course for BMEG that covers topics like human anatomy, physiology & histology. The course includes a cadaver lab to complement the theory learned in the course. "
     category: "BMEG"
 
   - title: "BMEG357- Biomedical Engineering Design II"
-    summary: "Currently enrolled - This is a design course for BMEG focused on the design process for clinical clients & verifying prototypes with end users. "
+    summary: "This is a design course for BMEG focused on the design process for clinical clients & verifying prototypes with end users. "
     category: "BMEG"
 
   - title: "MICB323- Molecular Immunology and Virology Laboratory"
-    summary: "Currently enrolled - This lab course covered the genetic manipulation of bacteria along with immunological & virological procedures. Protocols taught in the course include SDS-Page, Western blotting, ELISAs among others. "
+    summary: "This lab course covered the genetic manipulation of bacteria along with immunological & virological procedures. Protocols taught in the course include SDS-Page, Western blotting, ELISAs among others. "
     category: "MICB"
 
   - title: "CPSC221- Basic Algorithms and Data Structures"
-    summary: "Currently enrolled - This course is focused on the design & analysis of basic algorithims along with data structures. It covers searching & sorting algorithims along with basic data structures, graphs & concurrency."
+    summary: "This course is focused on the design & analysis of basic algorithims along with data structures. It covers searching & sorting algorithims along with basic data structures, graphs & concurrency."
     category: "CPSC"
 
 
